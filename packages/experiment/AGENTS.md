@@ -1,6 +1,6 @@
 # @agent-evals/experiment
 
-The runner: it reads an experiment, freezes its design, runs each arm on each task, and writes run records.
+This package runs frozen experiments and prompt smoke checks.
 
 <!-- package-facts:start -->
 
@@ -8,13 +8,14 @@ The runner: it reads an experiment, freezes its design, runs each arm on each ta
 
 - Package name: `@agent-evals/experiment`
 - Workspace dependencies: `@agent-evals/records`, `@agent-evals/statistics`, `@agent-evals/verdict`
-- External dependencies: `zod`
+- External dependencies: `@ai-sdk/anthropic`, `@ai-sdk/openai`, `@ai-sdk/openai-compatible`, `@anthropic-ai/sdk`, `ai`, `zod`
 - Export subpaths: `.`
 
 <!-- package-facts:end -->
 
 ## Owns
 
+- `src/smoke/`: case scaffolding, discovery, rendering, model calls, budgets, and per-case grades.
 - `src/spec.ts`: the experiment file schema and `loadExperiment`.
 - `src/lock.ts`: `freezeExperiment`, `checkLock`, and the digest of the design and of each input file.
 - `src/schedule.ts`: the seeded order of the tasks and of the arms.

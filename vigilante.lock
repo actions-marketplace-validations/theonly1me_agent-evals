@@ -7,7 +7,10 @@ powers = ["exec"]
 powers = ["exec"]
 
 [code."packages/experiment"]
-powers = ["exec"]
+powers = [
+    "exec",
+    "network",
+]
 
 [code.tooling]
 powers = ["exec"]
@@ -17,6 +20,13 @@ powers = [
     "third_party_action:googleapis/release-please-action",
     "third_party_action:oven-sh/setup-bun",
     "third_party_action:theonly1me/vigilante",
+]
+
+[ci.".github/workflows/prompt-evals.yml"]
+powers = [
+    "secret:ANTHROPIC_API_KEY",
+    "secret:MODEL_API_KEY",
+    "secret:OPENAI_API_KEY",
 ]
 
 [ci.".github/workflows/release.yml"]

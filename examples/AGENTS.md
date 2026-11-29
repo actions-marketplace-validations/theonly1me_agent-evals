@@ -15,7 +15,9 @@ Experiments that show how to use agent-evals. It is a private workspace and ship
 
 ## Owns
 
-- Each folder is one experiment with its spec, its graders, and its aggregate results.
+- The experiment folders contain their specs, graders, and aggregate results.
+- `prompt-standards/suite.json` is a standalone smoke suite for a delivery code.
+- `prompt-standards/prompt-evals.yml` is the starter workflow to copy into a product repository.
 
 ## Rules
 
