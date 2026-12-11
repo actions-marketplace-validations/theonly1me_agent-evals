@@ -13,11 +13,11 @@
     "@agent-evals/records": "workspace:*",
     "@agent-evals/statistics": "workspace:*",
     "@agent-evals/verdict": "workspace:*",
-    "@ai-sdk/anthropic": "4.0.115",
-    "@ai-sdk/openai": "4.0.130",
-    "@ai-sdk/openai-compatible": "3.0.100",
-    "@anthropic-ai/sdk": "1.17.0",
-    "ai": "7.1.1",
+    "@ai-sdk/anthropic": "4.0.116",
+    "@ai-sdk/openai": "4.0.131",
+    "@ai-sdk/openai-compatible": "3.0.101",
+    "@anthropic-ai/sdk": "1.18.0",
+    "ai": "7.1.2",
     "zod": "^4.6.7"
   }
 }
