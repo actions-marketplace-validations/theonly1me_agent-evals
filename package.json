@@ -23,11 +23,11 @@
     "stage": "turbo run stage"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
+    "@biomejs/biome": "2.6.11",
     "@types/bun": "1.4.5",
-    "knip": "6.51.1",
-    "prettier": "3.10.2",
-    "turbo": "2.11.13",
+    "knip": "6.56.0",
+    "prettier": "3.10.3",
+    "turbo": "2.11.14",
     "typescript": "5.9.3"
   }
 }
